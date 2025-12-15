@@ -1,0 +1,193 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 2rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal {
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+  border: 3px solid #2E5090;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(46, 80, 144, 0.3);
+  animation: slideUp 0.3s ease;
+  overflow: hidden;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #2E5090;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  line-height: 1;
+  padding: 0;
+}
+
+.closeButton:hover {
+  background-color: rgba(46, 80, 144, 0.1);
+  transform: rotate(90deg);
+}
+
+.content {
+  padding: 2.5rem;
+  padding-top: 3rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  color: #2E5090;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.name {
+  font-size: 1.1rem;
+  color: #000000;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: center;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #2E5090;
+}
+
+.section {
+  margin-bottom: 1.5rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  color: #2E5090;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.contactInfo p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #000000;
+  line-height: 1.6;
+}
+
+.contactInfo strong {
+  color: #000000;
+  font-weight: 600;
+}
+
+.link {
+  color: #000000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.link:hover {
+  text-decoration: underline;
+  color: #1a3a6b;
+}
+
+.services {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #000000;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.footerLink {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #2E5090;
+  text-align: center;
+}
+
+.s1mpleLink {
+  color: #2E5090;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.s1mpleLink:hover {
+  color: #1a3a6b;
+  text-decoration: underline;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    padding: 1rem;
+  }
+
+  .modal {
+    max-width: 100%;
+  }
+
+  .content {
+    padding: 2rem;
+    padding-top: 2.5rem;
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .name {
+    font-size: 1rem;
+  }
+}
+
